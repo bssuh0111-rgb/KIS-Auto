@@ -52,3 +52,4 @@ Render + Postgres + 한국투자증권(KIS) API용 최소 실행 뼈대입니다
 - **리밸런싱 계산 로직 추가**: `app/services/strategy_engine.py`
 - **웹 화면 라우트 추가**: `app/main.py` 또는 `app/routers/`
 - **cron 실제 처리 추가**: `app/jobs/daily_sync.py`, `app/jobs/rebalance_runner.py`
+"# KIS-Auto" 
